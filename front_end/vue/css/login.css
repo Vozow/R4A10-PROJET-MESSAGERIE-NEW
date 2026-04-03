@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap');
+
+:root {
+    --bg-white: #ffffff;
+    --bg-app: #f4f7f9;
+    --blue-primary: #3b82f6;
+    --blue-hover: #2563eb;
+    --blue-light: #eff6ff;
+    --blue-border: #bfdbfe;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+    --error-bg: #fee2e2;
+    --error-text: #b91c1c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: var(--bg-app);
+    color: var(--text-main);
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header {
+    background-color: var(--blue-primary);
+    color: var(--bg-white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.main-title p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--bg-white);
+    letter-spacing: 0.5px;
+}
+
+.container {
+    flex-grow: 1;
+    padding: 2rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#authentification {
+    background-color: var(--bg-white);
+    width: 100%;
+    max-width: 400px;
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+#authentification h1 {
+    color: var(--text-main);
+    font-size: 1.75rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+#error-area {
+    background-color: var(--error-bg);
+    color: var(--error-text);
+    padding: 0.75rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Regroupement des zones de saisie pour l'inscription et la connexion */
+#username-area, #email-area, #password-area {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--text-main);
+    font-size: 0.95rem;
+}
+
+.form_text {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form_text:focus {
+    outline: none;
+    border-color: var(--blue-primary);
+    box-shadow: 0 0 0 3px var(--blue-light);
+}
+
+#validation {
+    width: 100%;
+    background-color: var(--blue-primary);
+    color: var(--bg-white);
+    padding: 0.875rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 0.5rem;
+}
+
+#validation:hover {
+    background-color: var(--blue-hover);
+}
+
+/* Application du style aux deux liens de redirection */
+#signup-link, #login-link {
+    display: block;
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--blue-primary);
+    transition: color 0.2s;
+}
+
+#signup-link:hover, #login-link:hover {
+    color: var(--blue-hover);
+    text-decoration: underline;
+}
+
+footer {
+    background-color: var(--blue-primary);
+    color: var(--bg-white);
+    padding-top: 2rem;
+    margin-top: auto;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0rem 2rem 2rem 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-section {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-section a {
+    color: var(--bg-white);
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.footer-section a:hover {
+    color: var(--bg-white);
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.8);
+    background-color: var(--blue-hover);
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <title>Conversation</title>
+    <meta charset="UTF-8">
+    <link rel="icon" href="./image/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/conversation.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <div class="main-title">
+                <a href="../index.html">Messagerie</a>
+            </div>
+            <div class="logout-section">
+                <button id="logout">Se Déconnecter</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="return-section">
+        <a href="../index.html" id="return-link">← Retour</a>
+    </div>
+
+    <div class="container">
+        <div id="conversation-container">
+            <h2 id="conversation-title">Conversation</h2>
+            <div id="messages">
+            </div>
+            <form id="message-form">
+                <input type="text" id="message-input" placeholder="Votre message..." autocomplete="off" required>
+                <button type="submit" id="send-btn">Envoyer</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Crédits</h3>
+                <a href="https://www.linkedin.com/in/ettarfaoui-abdelrahni/">Abdelrahni ETTARFAOUI</a>
+                <a href="https://www.linkedin.com/in/ilyas-turmine/">Ilyas TURMINE</a>
+                <a href="https://iut.univ-tlse3.fr">IUT Informatique de Toulouse</a>
+                <a href="https://www.univ-tlse3.fr">Université de Toulouse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 IUT Informatique de Toulouse - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../controleur/conversation.js"></script>
+
+</body>
+
+</html>

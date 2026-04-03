@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" connectionConfig="{&quot;serverAliveInterval&quot;:300}" host="ssh-messagerieiut3auth.alwaysdata.net" id="d05e71a0-35ca-492c-a3d4-78c9ce1001fe" port="22" nameFormat="DESCRIPTIVE" username="messagerieiut3auth" useOpenSSHConfig="true" />
+    </configs>
+  </component>
+</project>

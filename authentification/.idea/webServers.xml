@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="b64d1c6e-b357-48e0-a33d-019df02120a6" name="messagerie-auth">
+        <fileTransfer rootFolder="/home/messagerieiut3auth" accessType="SFTP" host="ssh-messagerieiut3auth.alwaysdata.net" port="22" sshConfigId="d05e71a0-35ca-492c-a3d4-78c9ce1001fe" sshConfig="messagerieiut3auth@ssh-messagerieiut3auth.alwaysdata.net:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
