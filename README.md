@@ -11,7 +11,7 @@ Ce site a été développé uniquement avec les langages HTML5, CSS, PHP et Java
 
 # Démonstration du site
 
-Pour tester le site, vous pouvez vous rendre sur [Messagerie](https://messagerieiut3.alwaysdata.net). Celui-ci est hébergé par nos soins et utilise le même code que la partie Front-End présente dans le dépôt (repository [GitHub](https://github.com/Vozow/R401_PROJET_PHP_BASKIP)).
+Pour tester le site, vous pouvez vous rendre sur [Messagerie](https://messagerieiut3.alwaysdata.net). Celui-ci est hébergé par nos soins et utilise le même code que la partie Front-End présente dans le dépôt (repository [GitHub](https://github.com/Vozow/R4A10-PROJET-MESSAGERIE-NEW)).
 
 ## Authentification
 
